@@ -25,14 +25,6 @@ Gradient Boosting was selected as the final model because it achieved the best o
 
 The original dataset was based on a synthetic cybersecurity dataset from Kaggle. A cleaned and transformed version used in this project is included as cyber_risk_final.csv.
 
-## Running the API
-
-```bash
-uvicorn app:app --reload
-
-Then open:
-http://127.0.0.1:8000/docs
-
 ## Dashboard Preview
 ![Dashboard](dashboard.png)
 ![Dashboard](dashboard2.png)
@@ -42,3 +34,11 @@ http://127.0.0.1:8000/docs
 
 ## Model Performance
 ![Accuracy](accuracy.png)
+
+## Running the API
+
+```bash
+uvicorn app:app --reload
+
+Then open:
+http://127.0.0.1:8000/docs
